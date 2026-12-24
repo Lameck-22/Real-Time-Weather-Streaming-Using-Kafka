@@ -18,6 +18,7 @@ Real-Time-Weather-Streaming-Using-Kafka/
 ├── weather_producer.py     # Publishes extracted weather events to a Kafka topic
 └── weather_consumer.py     # Consumes Kafka messages and loads them into PostgreSQL
 ```
+<img width="1344" height="756" alt="image_8bee20a3" src="https://github.com/user-attachments/assets/8753fe22-3dc2-49b8-90b2-f4ad9fcb4af3" />
 
 ## Tech Stack
 
